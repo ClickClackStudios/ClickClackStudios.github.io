@@ -23,6 +23,30 @@ img {
 	padding: 0.75em 2em;
 }
 
+.header-container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.logo {
+	width: 3em;
+	height: 3em;
+	display: inline;
+	margin-right: 12px;
+}
+
+.date-container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.date-arrow {
+	font-size: 1.5em;
+	padding: 0 40px;
+}
+
 .no-box {
 	font-size: 6em;
 	color: #b62f2f;
