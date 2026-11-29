@@ -24,3 +24,4 @@ jobs:
           gh pr merge staging
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.event.repository.name }}
