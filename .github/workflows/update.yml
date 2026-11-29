@@ -18,6 +18,8 @@ jobs:
 
     # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
+      - name: checkout
+        uses: actions/checkout@v4
       - name: Merge staging to main
         run: |
           gh pr create --head staging --base main --title "Publish from staging" --body "Automatic merge from gh action"
