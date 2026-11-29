@@ -17,6 +17,15 @@ img {
 	border-radius: 4px;
 }
 
+a {
+	text-decoration: none;
+	color: white;
+}
+
+a:hover {
+	color: #ee3;
+}
+
 .main-container {
 	max-width: 600px;
 	margin: 0 auto;
@@ -55,7 +64,7 @@ img {
 	font-size: 6em;
 	color: #b62f2f;
 	width: fit-content;
-	margin: 0 auto;
+	margin: 0 auto 16px auto;
 	padding: .1em .5em;
 	background-color: #111;
 	border: 2px solid #666;
