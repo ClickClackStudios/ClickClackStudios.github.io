@@ -5,8 +5,9 @@ name: Publish from staging
 # Controls when the workflow will run
 on:
   schedule:
-  # Update at 13:00 UTC (8AM EST)
-  - cron: '0 13 * * *'
+  # Update at 8:00 AM --Update at 13:00 UTC (8AM EST)-- 13 ran at 1pm cali time despite the docs so 
+  - cron: '0 8 * * *'
+    timezone: "America/New_York"
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
