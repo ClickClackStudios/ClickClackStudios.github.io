@@ -71,6 +71,11 @@ a:hover {
 	border-radius: 4px;
 }
 
+.yt-video {
+	width: 100%;
+	aspect-ratio: 16/9;
+}
+
 
 
 
