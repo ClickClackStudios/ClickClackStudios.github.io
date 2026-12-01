@@ -17,8 +17,12 @@ img {
 	border-radius: 4px;
 }
 
-a {
+.date-arrow {
 	color: white;
+}
+
+a {
+	color: #30bd95;
 }
 
 a:hover {
@@ -77,6 +81,15 @@ a:hover {
 }
 
 
+.chart-list {
+	padding: 16px 0;
+}
+
+.chart-list li {
+	list-style-type: none;
+	font-size: 1.25em;
+	padding: 4px 0;
+}
 
 
 
