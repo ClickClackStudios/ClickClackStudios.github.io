@@ -76,6 +76,10 @@ a:hover {
 	border-radius: 4px;
 }
 
+.maybe {
+	color: #fea00e;
+}
+
 .yt-video {
 	width: 100%;
 	aspect-ratio: 16/9;
@@ -101,6 +105,16 @@ a:hover {
 
 .editors-note-title {
 	color: #b62f2f;
+}
+
+.yt-icon {
+	display: inline;
+	height: 1.5em;
+	width: 1.5em;
+	border: none;
+	position: relative;
+	left: -10px;
+	top: 4px;
 }
 
 
