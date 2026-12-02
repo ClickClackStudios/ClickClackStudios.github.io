@@ -11,11 +11,12 @@ h1,h2,h3,h4,h5,h6 {
 	font-weight: 400;
 }
 
-img {
+img, video {
 	width: 100%;
 	border: 1px solid #666;
 	border-radius: 4px;
 }
+
 
 .date-arrow {
 	color: white;
@@ -89,6 +90,17 @@ a:hover {
 	list-style-type: none;
 	font-size: 1.25em;
 	padding: 4px 0;
+}
+
+.editors-note {
+	font-size: 0.875em;
+	font-style: italic;
+	color: #808080;
+	padding-bottom: 24px;
+}
+
+.editors-note-title {
+	color: #b62f2f;
 }
 
 
