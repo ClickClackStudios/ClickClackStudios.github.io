@@ -97,6 +97,12 @@
       shakeRow(curRow);
       return;
     }*/
+    if (guessWord.split("").sort().join("") === "AEIOU") {
+      setStatus("hey cmon man im tryna be nice");
+      shakeRow(curRow);
+      return;
+    }
+
     const states=rowStates(curRow);
     guesses.push(states);
 
