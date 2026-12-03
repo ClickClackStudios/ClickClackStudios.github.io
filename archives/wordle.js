@@ -9,7 +9,7 @@
   // any word this round could pick is always accepted as a valid guess.
   //const VALID_SET = new Set([...VALID_GUESSES, ...UNLIMITED_WORDS]);
 
-  const ANSWER_SET = ["DREAM", "CHART", "STARS", "PENNY", "SWING", "PITCH", "LONER", "ALBUM", "JUDGE"];
+  const ANSWER_SET = ["DREAM", "CHART", "STARS", "PENNY", "SWING", "PITCH", "LONER", "ALBUM", "JUDGE", "SPIKE", "CLEAT", "MUSIC", "GRACE", "CREST"];
   function pickWord(){
     //return UNLIMITED_WORDS[Math.floor(Math.random()*UNLIMITED_WORDS.length)];
     return ANSWER_SET[Math.floor(Math.random()*ANSWER_SET.length)];
