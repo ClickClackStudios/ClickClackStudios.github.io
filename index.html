@@ -15,6 +15,9 @@
 		<link href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@300;400&display=swap" rel="stylesheet">
 		
 		<link rel="stylesheet" href="/main.css">
+		
+		<script src="/archives/wordle.js"></script>
+		<link rel="stylesheet" href="/archives/wordle.css">
   </head>
 	
   <body>
@@ -27,58 +30,37 @@
 			</div>
 			
 			<div class="date-container">
-				<a class="date-arrow" href="/archives/2026-12-01">🞀</a>
-				<h3 class="date">2026/12/02</h3>
+				<a class="date-arrow" href="/archives/2026-12-02">🞀</a>
+				<h3 class="date">2026/12/03</h3>
 				<a class="date-arrow"></a>
 			</div>
 			
 			<p>
-				<a href="https://www.youtube.com/watch?v=Yq2j830DSaQ" target="_blank" rel="noopener noreferrer">
-					<img class="yt-icon" src="/media/youtube.png" />Today's Video Report
+				<a href="https://www.youtube.com/@chartingthestarsnews" target="_blank" rel="noopener noreferrer">
+					<img class="yt-icon" src="/media/youtube.png" />Youtube Channel
 				</a>
 			</p>
-			
-			<p class="editors-note"><span class="editors-note-title">Editor's Note:</span> The original draft of this report was written before the accusations were raised about the veracity of oinqs's statement. In alignment with our goals to provide you with as much Charting the Stars news as possible, we have elected to publish this draft in its original form. Additional analysis taking into account the most recent statements by Cheryl is included at the end.</p>
 			
 			<p>Have the results been announced for the Charting the Stars contest?</p>
 			<div class="no-box"><span>No.</span></div>
 			
-			<p>We have continued to consider the meaning of yesterday's leaks...</p>
-			<img src="/media/corkboardsummary.png" alt="Conclusion from yesterday's theory collage, including a Discord message and note: &quot;From the future?&quot;" />
-			<p>Perhaps a clue could be hidden in the charts themselves. All signs clearly pointed towards a Future Person, so one of the Future People charts is the obvious choice. However, future person Serra also submitted a chart for <em>Ball is Infinite</em>. The Daily CtS News team calls on our readers to play these charts in hopes that something will be revealed. The Discord posts for each chart are linked below.</p>
-			
-			<img src="/media/lasag.png" alt="Discord messages from Cheryl: i dont even know who oinqs is they are NOT a reliable source. charting the stars news: i just had a microwave vegetable lasagna for lunch and it was soooo good" />
-			
-			<p>Despite the seeming consistency and logic of the statement from oinqs and its implications, CtS panel member and expert project juggler Cheryl Stelli denies oinqs having any inside connection and casts doubt on their reliability. Though we don't know all the details, this claim demands that we consider alternative directions for our research. Luckily, the vegetable lasagna points immediately towards DE_TASSEL.</p>
-			
-			<img src="/media/delasag.png" alt="Discord message from SFToons: &quot;de_lasagna 25&quot;" />
-			
-			<video controls>
-				<source src="/media/dripshort.mp4" type="video/mp4">
-				Your browser does not support HTML video.
-			</video>
-			
-			<p>A further post features Proper Rhythm, leading to another possibility. All of these leads are compiled here. Please play some and report on anything that jumps out at you. You don't know what could lead to the next clue!</p>
-			
-			<ul class="chart-list">
-				<li><a href="https://discord.com/channels/532716423982612480/1561518200863334420" target="_blank" rel="noopener noreferrer">Future People (lv. 23 past) by 4frogs</a></li>
-				<li><a href="https://discord.com/channels/532716423982612480/1569031486928199880" target="_blank" rel="noopener noreferrer">DE_TASSEL (lv. 20 restless) by D</a></li>
-				<li><a href="https://discord.com/channels/532716423982612480/1571566545174528213" target="_blank" rel="noopener noreferrer">Future People (lv. 23 Afterlife) by lemonhuni</a></li>
-				<li><a href="https://discord.com/channels/532716423982612480/1571691172420919476" target="_blank" rel="noopener noreferrer">Proper Rhythm (live) (lv. 20 off-rhythm) by rebeacca</a></li>
-				<li><a href="https://discord.com/channels/532716423982612480/1562859686112395374" target="_blank" rel="noopener noreferrer">Future People (lv. 20 stardreamer) by aidyy</a></li>
-				<li><a href="https://discord.com/channels/532716423982612480/1562167289208373328" target="_blank" rel="noopener noreferrer">Ball Is Infinite (lv. 22 Curveball) by Serra-Orco</a></li>
-				<li><a href="https://discord.com/channels/532716423982612480/1568521562376769536" target="_blank" rel="noopener noreferrer">Future People (lv. 20 Fleeting Dream) by nat_the_octo</a></li>
-				<li><a href="https://discord.com/channels/532716423982612480/1564388808449851482" target="_blank" rel="noopener noreferrer">Future People (lv. 23 daydream) by alex schmalex</a></li>
-				<li><a href="https://discord.com/channels/532716423982612480/1561513593856466954" target="_blank" rel="noopener noreferrer">Future People (lv. 23 daydream) by kwaks</a></li>
-			</ul>
+			<div class="board-col">
+				<p class="status-line" id="status">guess the word in 6 tries</p>
+				<div id="board"></div>
+				<div id="keyboard"></div>
+				<div class="actions">
+					<button id="nextBtn" style="display:none;background:var(--accent);color:#fff;border-color:var(--accent);">next word</button>
+					<button id="copyBtn" style="display:none;background:var(--accent);color:#fff;border-color:var(--accent);">Copy Results</button>
+				</div>
+				<!--p class="status-line" id="sessionLine" style="margin-top:10px;"></p-->
+			</div>
 			
 			<p>This concludes today's Charting the Stars news.</p>
 			<br />
 			
 			<h3>Discussion</h3>
-			<img src="/media/sfbrag.png" alt="Youtube comment from SFToons: &quot;war den is NOT that hard its only a 20 gng&quot;" />
-			<img src="/media/fatesealed.png" alt="Discord messages. crystal: &quot;all i did was post a seal&quot; unbeatable-arcade-mode: &quot;you sealed our fate&quot; crystal: [image of a seal]" />
-			<img src="/media/fartingonmars.png" alt="Discord message from charting the stars discussion: &quot;farting on mars discussion&quot;" />
+			<img src="/media/thirdtime.png" alt="" />
+			<img src="/media/restretcha.png" alt="" />
 		</div>
 	</body>
 </html>

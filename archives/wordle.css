@@ -1,0 +1,198 @@
+:root{
+  --bg:#121213; --panel:#1c1c1e; --ink:#e8e8e6; --ink-soft:#a8a6a3; --ink-faint:#7a7876;
+  --border:#3a3a3c; --accent:#4fae8c; --accent-soft:#1d3830;
+  --correct:#538d4e; --present:#a89337;
+  /* Deliberately NOT the same as --key-bg (#3a3a3c) - they used to be
+     identical, which made an "absent" (wrong-letter) key on the keyboard
+     visually indistinguishable from a key nobody had tried yet, defeating
+     the whole point of greying out ruled-out letters. Darker than
+     --key-bg so absent keys visibly recede against untried ones. */
+  --absent:#232326;
+  --key-bg:#3a3a3c; --ad-bg:#3d2a20; --ad-border:#6b4530; --ad-ink:#e0a888; --radius:10px;
+  --toast-bg:#e8e8e6; --toast-text:#121213;
+}
+
+.board-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 8px;
+  position: relative;
+}
+
+#board {
+    display: grid;
+    grid-template-rows: repeat(6, 1fr);
+    gap: 5px;
+    margin-bottom: 14px;
+}
+.row {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 5px;
+}
+.tile {
+    width: clamp(48px, 17vw, 64px);
+    height: clamp(48px, 17vw, 64px);
+    border: 2px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: clamp(20px, 6.5vw, 28px);
+    border-radius: 6px;
+    text-transform: uppercase;
+    background: var(--panel);
+    color: var(--ink);
+}
+.tile.correct {
+    background: var(--correct);
+    border-color: var(--correct);
+    color: #fff;
+}
+.tile.present {
+    background: var(--present);
+    border-color: var(--present);
+    color: #fff;
+}
+.tile.absent {
+    background: var(--absent);
+    border-color: var(--absent);
+    color: #fff;
+}
+
+@keyframes tileFlip {
+    0% {
+        transform: rotateX(0deg);
+    }
+    50% {
+        transform: rotateX(90deg);
+    }
+    100% {
+        transform: rotateX(0deg);
+    }
+}
+.tile.flip {
+    animation: tileFlip 0.5s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+    .tile.flip {
+        animation: none;
+    }
+}
+
+@keyframes tileBounce {
+    0%,
+    20% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-14px);
+    }
+    60% {
+        transform: translateY(0);
+    }
+    80% {
+        transform: translateY(-6px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+.tile.bounce {
+    animation: tileBounce 0.6s ease both;
+}
+@media (prefers-reduced-motion: reduce) {
+    .tile.bounce {
+        animation: none;
+    }
+}
+
+@keyframes shake {
+    10%,
+    90% {
+        transform: translateX(-2px);
+    }
+    20%,
+    80% {
+        transform: translateX(4px);
+    }
+    30%,
+    50%,
+    70% {
+        transform: translateX(-8px);
+    }
+    40%,
+    60% {
+        transform: translateX(8px);
+    }
+}
+.row.shake {
+    animation: shake 0.35s;
+}
+@media (prefers-reduced-motion: reduce) {
+    .row.shake {
+        animation: none;
+    }
+}
+
+#keyboard {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+    max-width: 460px;
+}
+.krow {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+.key {
+    background: var(--key-bg);
+    border: none;
+    border-radius: 6px;
+    padding: 0;
+    height: 46px;
+    flex: 1;
+    font-weight: 600;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: var(--ink);
+    min-width: 0;
+}
+.key.wide {
+    flex: 1.6;
+    font-size: 10px;
+}
+.key.correct {
+    background: var(--correct);
+    color: #fff;
+}
+.key.present {
+    background: var(--present);
+    color: #fff;
+}
+.key.absent {
+    background: var(--absent);
+    color: #fff;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin: 10px 0 4px;
+    font-size: 12px;
+}
+.actions button {
+    background: none;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 12px;
+    color: var(--ink-soft);
+    cursor: pointer;
+}
