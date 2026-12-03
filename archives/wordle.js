@@ -183,9 +183,12 @@
   
   function emojify(state){
     switch (state) {
-      case "correct": { return ":FFAs:"; }
+      case "correct": { return "🟩"; }
+      case "present": { return "🟨"; }
+      case "absent":  { return "⬛"; }
+      /*case "correct": { return ":FFAs:"; }
       case "present": { return ":SSDs:"; }
-      case "absent":  { return ":OTDs:"; }
+      case "absent":  { return ":OTDs:"; }*/
       default:       {return ":hmm:"; }
     }
   }
