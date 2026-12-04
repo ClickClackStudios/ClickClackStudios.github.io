@@ -1,0 +1,225 @@
+:root {
+	--bg: #f7f7d3;
+	--accent: #ff4b7d;
+	--dark: #2e2e26;
+	--text: #ff4b7d;
+}
+
+html, body {
+	margin: 0;
+	font-family: "Londrina solid", sans-serif;
+	font-weight: 300;
+	color: var(--text);
+	background-color: var(--bg);
+}
+p {
+	margin: 0;
+}
+
+.text-sm {
+	font-size: 32px;
+}
+.text-md {
+	font-size: 48px;
+}
+.text-lg {
+	font-size: 80px;
+}
+@media only screen and (max-width: 416px) {
+	.text-maybe-sm {
+		font-size: 2rem;
+	}
+}
+
+
+.page {
+	background: var(--bg);
+	width: 100%;
+	min-height: 100vh;
+	position: absolute;
+	transition: opacity 0.0s linear;
+}
+.trans {
+	opacity: 0;
+	pointer-events: none;
+}
+.hidden {
+	/*scrollable region is the height of the tallest page (if >100vh) if display yes and opacity 0, but we cut the transition anyway so we can just display none*/
+	display: none;
+	pointer-events: none;
+	/*min-height: 0;
+	height: 0;*/
+}
+
+.border {
+	position: absolute;
+	width: 100%;
+	height: 90px;
+	background-color: var(--accent);
+}
+.spacer {
+	height: 90px;
+}
+.sspacer {
+	height: 20px;
+}
+
+.bbottom {
+	bottom: 0;
+}
+
+.bpatht1 {
+	clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 80%);
+}
+.bpathb1 {
+	clip-path: polygon(0% 100%, 100% 100%, 100% 0%, 0% 20%);
+}
+
+.next-btn {
+	font-size: 16px;
+	background-color: var(--bg);
+	position: absolute;
+	right: 30%;
+	bottom: 10px;
+	padding: 20px;
+	clip-path: polygon(7.38% 25.34%, 67.17% 4.13%, 97.05% 21.96%, 95.57% 74.66%, 45.09% 96.62%, 4.43% 78.04%);
+	cursor: pointer;
+	transition: opacity 0.2s;
+}
+.next-btn:hover {
+	background-color: #f9f9a6;
+}
+
+
+.center {
+	align-items: center;
+}
+.t-right {
+	text-align: right;
+}
+.t-justify {
+	text-align: justify;
+}
+.not-too-wide {
+	max-width: 600px;
+	margin: 0 auto;
+}
+.column {
+	display: flex;
+	flex-direction: column;
+}
+.row {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+}
+.two-column {
+	display: grid;
+	grid-template-columns: 3fr 1fr;
+}
+.graph {
+	display: grid;
+	grid-template-columns: 160px 1fr;
+	column-gap: 20px;
+	--max-width: calc(min(400px, 100vw - 90px - 160px));/*160 ~= max label width*/
+	width: calc(160px + 20px + var(--max-width))
+}
+.graph-bar {
+	background-color: #3ce9fb;
+	width: calc(max(2px, var(--value) / var(--max-value) * var(--max-width)));
+	height: 100%;
+	transition: width 1.2s ease-out;
+}
+.short {
+	width: 150px;
+}
+.width-100 {
+	width: 100%;
+}
+.space-around {
+	justify-content: space-around;
+}
+.space-between {
+	justify-content: space-between;
+}
+.flex-center {
+	justify-content: center;
+}
+.rgap-10 {
+	row-gap: 10px;
+}
+.rgap-30 {
+	row-gap: 30px;
+}
+.rgap-80 {
+	row-gap: 80px;
+}
+.cgap-10 {
+	column-gap: 10px;
+}
+.cgap-30 {
+	column-gap: 30px;
+}
+.cgap-80 {
+	column-gap: 80px;
+}
+.px-30 {
+	padding-left: 30px;
+	padding-right: 30px;
+}
+
+
+.album {
+	width: 120px;
+	height: 120px;
+	border: 2px solid #bbb;
+}
+.album-lg {
+	width: 150px;
+	height: 150px;
+}
+
+
+@property --num {
+	syntax: "<integer>";
+	initial-value: 0;
+	inherits: true;
+}
+
+.anim-num {
+	transition: --num 4s cubic-bezier(.19,1,.22,1);
+	counter-reset: num var(--num);
+}
+.anim-num::after {
+	content: counter(num);
+}
+
+.delay-1 {transition-delay: 0.1s;}
+.delay-2 {transition-delay: 0.2s;}
+.delay-3 {transition-delay: 0.3s;}
+.delay-4 {transition-delay: 0.4s;}
+.delay-5 {transition-delay: 0.5s;}
+.delay-6 {transition-delay: 0.6s;}
+.delay-7 {transition-delay: 0.7s;}
+.delay-8 {transition-delay: 0.8s;}
+.delay-9 {transition-delay: 0.9s;}
+.delay-10{transition-delay: 1.0s;}
+
+
+
+.num-submissions {--num: 65;}
+.num-songs {--num: 27;}
+.num-minutes {--num: 122;}
+.num-notes {--num: 47397;}
+.num-miccheck {--num: 8;}
+.num-futurepeople {--num: 7;}
+.num-dialtone {--num: 6;}
+.num-comments {--num: 3042;}
+.num-stars {--num: 62;}
+.num-messages {--num: 2329;}
+.num-originals {--num: 21;}
+.num-album {--num: 15;}
+.num-bsides {--num: 2;}
+
+.num-zero {--num: 0;}
+.width-zero {width: 0;}
