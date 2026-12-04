@@ -117,6 +117,22 @@ a:hover {
 	top: 4px;
 }
 
+.too-big {
+	font-size: 4em;
+}
+
+.align-left {
+	text-align: left;
+}
+.align-right {
+	text-align: right;
+}
+
+.qr-code {
+	border: none;
+	width: 70%;
+}
+
 
 
 
