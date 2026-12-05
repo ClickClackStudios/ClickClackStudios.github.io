@@ -1,0 +1,128 @@
+html {
+	min-height: 100vh;
+	font-family: "Londrina solid", sans-serif;
+	color: white;
+	background: #1e1d1e;
+	background: repeating-linear-gradient(45deg, #260e16, #1e1d1e 300px, #260e16 600px);
+	font-weight: 300;
+}
+
+h1,h2,h3,h4,h5,h6 {
+	font-family: "Archivo Black", "Calibri", sans-serif;
+	font-weight: bold;
+	letter-spacing: 1.5px;
+	color: #ec3e64;
+	text-shadow: 0.05em 0 #f6a3b5, 0.075em 0 #fbdce3,
+	-0.0em 0.05em #fff,-0.019em 0.046em #fff,-0.035em 0.035em #fff,-0.046em 0.019em #fff,-0.05em 0.0em #fff,-0.046em -0.019em #fff,-0.035em -0.035em #fff,-0.019em -0.046em #fff,-0.0em -0.05em #fff,0.075em 0.05em #fff,0.094em 0.046em #fff,0.11em 0.035em #fff,0.121em 0.019em #fff,0.125em 0.0em #fff,0.121em -0.019em #fff,0.11em -0.035em #fff,0.094em -0.046em #fff,0.075em -0.05em #fff,0.015em -0.05em #fff,0.03em -0.05em #fff,0.045em -0.05em #fff,0.06em -0.05em #fff,0.015em 0.05em #fff,0.03em 0.05em #fff,0.045em 0.05em #fff,0.06em 0.05em #fff
+}
+h1 {
+	font-size: 1.75rem;
+}
+
+img, video {
+	width: 100%;
+	border: 1px solid #666;
+	border-radius: 4px;
+}
+
+
+.date-arrow {
+	color: white;
+}
+
+a {
+	color: #30bd95;
+}
+
+a:hover {
+	color: #ee3;
+}
+
+.main-container {
+	max-width: 600px;
+	margin: 0 auto;
+	background-color: #262e2f75;
+	text-align: center;
+	padding: 0.75em 2em;
+	border-radius: 4px;
+}
+
+.header {
+	margin: 0;
+}
+
+.header-container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+@media only screen and (max-width: 500px) {
+	.header-container {
+		flex-direction: column;
+	}
+	.header-a {
+		position: relative;
+		top: 1.75rem;
+		left: 0.5rem;
+	}
+	.header-b {
+		position: relative;
+		top: -1.125rem;
+		left: -2.5rem;
+	}
+}
+
+.logo {
+	width: auto;
+	height: 5em;
+	display: inline;
+	margin: 0 12px;
+	border: none;
+}
+
+.date-container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.date-arrow {
+	font-size: 1.5em;
+	padding: 0 40px;
+	text-decoration: none;
+}
+
+.no-box {
+	font-size: 6em;
+	color: #b62f2f;
+	width: fit-content;
+	margin: 0 auto 16px auto;
+	padding: .1em .5em;
+	background-color: #111;
+	border: 2px solid #666;
+	border-radius: 4px;
+}
+
+.maybe {
+	color: #fea00e;
+}
+
+.yes {
+	color: #44ff66;
+}
+
+.yt-video {
+	width: 100%;
+	aspect-ratio: 16/9;
+}
+
+.yt-icon {
+	display: inline;
+	height: 1.5em;
+	width: 1.5em;
+	border: none;
+	position: relative;
+	left: -10px;
+	top: 4px;
+}
