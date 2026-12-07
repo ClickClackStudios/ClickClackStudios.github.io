@@ -1,3 +1,5 @@
+// BUG: Steps not calculated right for some groups like d d d [dddd~~~~~] (returns 4 total steps instead of len(group)*4). Typical case results are okay given the double types
+
 let lastGoodCode, lastGoodIr, lastGoodOutput, warnings;
 let ctx, canvasWidth, canvasHeight;
 let imgs = {};
