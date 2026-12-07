@@ -1,0 +1,97 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Daily CtS News</title>
+		
+		<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+		<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+		<link rel="manifest" href="/site.webmanifest">
+		
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@300;400&display=swap" rel="stylesheet">
+		
+		<link rel="stylesheet" href="/main.css">
+		
+		<script src="/archives/cycles.js"></script>
+  </head>
+	
+  <body>
+		<div class="preloads">
+			<img id="img-normal" src="/media/cycles/normal.png" />
+			<img id="img-spike" src="/media/cycles/spike.png" />
+			<img id="img-mid" src="/media/cycles/mid.png" />
+			<img id="img-holdrel" src="/media/cycles/holdrel.png" />
+			<img id="img-unknown" src="/media/cycles/unknown.png" />
+		</div>
+		
+		<div id="stars"></div>
+		
+		<div class="main-container">
+			<div class="header-container">
+				<a href="/"><img class="logo" src="/android-chrome-512x512.png" alt="Logo" /></a>
+				<h1 class="header">Daily Charting the Stars News</h1>
+			</div>
+			
+			<div class="date-container">
+				<a class="date-arrow" href="/archives/2026-12-06">🞀</a>
+				<h3 class="date">2026/12/07</h3>
+				<a class="date-arrow"></a>
+			</div>
+			
+			<p>
+				<a href="https://www.youtube.com/@chartingthestarsnews" target="_blank" rel="noopener noreferrer">
+					<img class="yt-icon" src="/media/youtube.png" />YouTube News Channel
+				</a>
+				<!--a href="https://youtu.be/2q7BMsTWziQ" target="_blank" rel="noopener noreferrer">
+					<img class="yt-icon" src="/media/youtube.png" />Today's Video Report
+				</a-->
+			</p>
+			
+			<p>Have the results been announced for the Charting the Stars contest?</p>
+			<div class="no-box"><span>No</span></div>
+			
+			<p>As the general public's desire for new star charts is bottomless, researchers have developed a new technique for creating charts.</p>
+			
+			<p>Silent Cycles is a language for generating charts based on <a href="https://tidalcycles.org/" target="_blank" rel="noopener noreferrer">Tidal Cycles</a>. It excels at repetitive patterns and complex polyrhythms. A prototype implementation is provided here. If your company is interested in support, please <a href="https://discord.com/users/181797856783368202" target="_blank" rel="noopener noreferrer">contact us</a> for enterprise pricing.</p>
+			
+			<p>Try out the preset buttons and experiment with the live assembler! Only the basics have been added. Hit object parsing has been altered to allow you to skip spaces between hit object names, more closely mimicking common notation. `8` is included as a macro, expanding to `[d,u]`. All warnings are non-fatal; the offending portion is generally skipped or replaced with a rest.</p>
+			
+			<div class="cycle-samples">
+				<button>dd,uuu,mmmm</button>
+				<button>u ds, d d [ddddddd]</button>
+				<button>d [d~u] d [[ddd]u]</button>
+				<button>dudud~~~ dduudud~</button>
+				<button>dddd 8d[dd]d 8uu8 8d~d</button>
+				<button>[dh,uh][dh,uh][dr,ur][dud~], m m m [mmm~]</button>
+			</div>
+			
+			<div class="two-column">
+				<label for="bpm">BPM</label>
+				<input type="number" name="bpm" id="bpm" value=120 />
+				<label for="bpc">Beats per Cycle</label>
+				<input type="number" name="bpc" id="bpc" value=8 />
+				<label for="start-time">Start Time</label>
+				<input type="number" name="start-time" id="start-time" value=0 />
+			</div>
+			<input type="text" name="cyclecode" id="cyclecode" value="[d d],[u u u],[m m m m]" spellcheck="false" />
+			<ul id="warnings"></ul>
+			<canvas id="preview-canvas" width=1200 height=300>Image canvas not supported.</canvas>
+			<textarea id="codeoutput" rows="16" readonly></textarea>
+			
+			<img src="/media/stagnated.png" alt="" />
+			<p>In sadder news, the CtS Discord Forum is soon to be locked. Charting is becoming Charted. Or has it been so for weeks now? At least there's one more milestone to look forward to. Maybe this could never have lasted forever, but there's no place I'd have rather been.</p>
+			
+			<p>This concludes today's Charting the Stars news.</p>
+			<br />
+			
+			<h3>Discussion</h3>
+			<img src="/media/thecharacter.png" alt="" />
+			<img src="/media/thejudgeswill.png" alt="" />
+			<img src="/media/pinkworld.png" alt="" />
+		</div>
+	</body>
+</html>
