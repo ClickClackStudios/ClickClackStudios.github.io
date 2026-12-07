@@ -15,9 +15,19 @@
 		<link href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@300;400&display=swap" rel="stylesheet">
 		
 		<link rel="stylesheet" href="/main.css">
+		
+		<script src="/archives/cycles.js"></script>
   </head>
 	
   <body>
+		<div class="preloads">
+			<img id="img-normal" src="/media/cycles/normal.png" />
+			<img id="img-spike" src="/media/cycles/spike.png" />
+			<img id="img-mid" src="/media/cycles/mid.png" />
+			<img id="img-holdrel" src="/media/cycles/holdrel.png" />
+			<img id="img-unknown" src="/media/cycles/unknown.png" />
+		</div>
+		
 		<div id="stars"></div>
 		
 		<div class="main-container">
@@ -27,8 +37,8 @@
 			</div>
 			
 			<div class="date-container">
-				<a class="date-arrow" href="/archives/2026-12-05">🞀</a>
-				<h3 class="date">2026/12/06</h3>
+				<a class="date-arrow" href="/archives/2026-12-06">🞀</a>
+				<h3 class="date">2026/12/07</h3>
 				<a class="date-arrow"></a>
 			</div>
 			
@@ -42,22 +52,46 @@
 			</p>
 			
 			<p>Have the results been announced for the Charting the Stars contest?</p>
-			<div class="no-box maybe"><span>No*</span></div>
+			<div class="no-box"><span>No</span></div>
 			
-			<img src="/media/moon.png" alt="" />
+			<p>As the general public's desire for new star charts is bottomless, researchers have developed a new technique for creating charts.</p>
 			
-			<p>This is a huge development! We have come across an early version of the <a href="/archives/2026-12-06-patch-notes">patch notes</a> for the next update in an unsecured Steamworks repository. Although there are no signs of the Charting the Stars winning chart being added, there are <em>two</em> contest charts added as a new "MOON" difficulty!</p>
+			<p>Silent Cycles is a language for generating charts based on <a href="https://tidalcycles.org/" target="_blank" rel="noopener noreferrer">Tidal Cycles</a>. It excels at repetitive patterns and complex polyrhythms. A prototype implementation is provided here. If your company is interested in support, please <a href="https://discord.com/users/181797856783368202" target="_blank" rel="noopener noreferrer">contact us</a> for enterprise pricing.</p>
 			
-			<img src="/media/notesmarked.png" alt="" />
-
-			<p>Though they weren't the winners, the authors of these charts should be honored. Not only will they be added into the base game, but they get to break the level 25 barrier in official charts for the first time.</p>
+			<p>Try out the preset buttons and experiment with the live assembler! Only the basics have been added. Hit object parsing has been altered to allow you to skip spaces between hit object names, more closely mimicking common notation. `8` is included as a macro, expanding to `[d,u]`. All warnings are non-fatal; the offending portion is generally skipped or replaced with a rest.</p>
+			
+			<div class="cycle-samples">
+				<button>dd,uuu,mmmm</button>
+				<button>u ds, d d [ddddddd]</button>
+				<button>d [d~u] d [[ddd]u]</button>
+				<button>dudud~~~ dduudud~</button>
+				<button>dddd 8d[dd]d 8uu8 8d~d</button>
+				<button>[dh,uh][dh,uh][dr,ur][dud~], m m m [mmm~]</button>
+			</div>
+			
+			<div class="two-column">
+				<label for="bpm">BPM</label>
+				<input type="number" name="bpm" id="bpm" value=120 />
+				<label for="bpc">Beats per Cycle</label>
+				<input type="number" name="bpc" id="bpc" value=8 />
+				<label for="start-time">Start Time</label>
+				<input type="number" name="start-time" id="start-time" value=0 />
+			</div>
+			<input type="text" name="cyclecode" id="cyclecode" value="[d d],[u u u],[m m m m]" spellcheck="false" />
+			<ul id="warnings"></ul>
+			<canvas id="preview-canvas" width=1200 height=300>Image canvas not supported.</canvas>
+			<textarea id="codeoutput" rows="16" readonly></textarea>
+			
+			<img src="/media/stagnated.png" alt="" />
+			<p>In sadder news, the CtS Discord Forum is soon to be locked. Charting is becoming Charted. Or has it been so for weeks now? At least there's one more milestone to look forward to. Maybe this could never have lasted forever, but there's no place I'd have rather been.</p>
 			
 			<p>This concludes today's Charting the Stars news.</p>
 			<br />
 			
 			<h3>Discussion</h3>
-			<img src="/media/advertising.png" alt="" />
-			<img src="/media/silent24hours.png" alt="" />
+			<img src="/media/thecharacter.png" alt="" />
+			<img src="/media/thejudgeswill.png" alt="" />
+			<img src="/media/pinkworld.png" alt="" />
 		</div>
 	</body>
 </html>

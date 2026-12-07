@@ -133,6 +133,56 @@ a:hover {
 	width: 70%;
 }
 
+.strikethrough {
+	text-decoration: line-through;
+}
+
+
+#cyclecode {
+	width: calc(100% - 7.2px);
+}
+#codeoutput {
+	width: 100%;
+}
+#preview-canvas {
+	width: 100%;
+}
+#warnings li {
+	text-align: left;
+}
+.preloads {
+	display: none;
+}
+.two-column {
+	display: grid;
+	grid-template-columns: 1fr auto;
+	margin: 0 auto;
+	column-gap: 12px;
+}
+.two-column label {
+	text-align: right;
+}
+.two-column input {
+	max-width: 4.5em;
+	text-align: right;
+}
+input {
+	font-family: monospace;
+	color: #ffa;
+	background-color: #333;
+}
+.cycle-samples {
+	margin-bottom: 1rem;
+}
+.cycle-samples button {
+	font-family: monospace;
+}
+#codeoutput {
+	color: #aaa;
+	background-color: #010;
+	resize: vertical;
+	margin-bottom: 2rem;
+}
 
 
 
