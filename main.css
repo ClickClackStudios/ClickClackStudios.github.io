@@ -58,7 +58,6 @@ a:hover {
 	justify-content: center;
 	align-items: center;
 }
-
 .date-arrow {
 	font-size: 1.5em;
 	padding: 0 40px;
@@ -75,16 +74,29 @@ a:hover {
 	border: 2px solid #666;
 	border-radius: 4px;
 }
-
+.splat-box {
+	width: fit-content;
+	margin: 0 auto 16px auto;
+	padding: 1.0rem 2.5rem;
+	background-color: #111;
+	border: 2px solid #666;
+	border-radius: 4px;
+}
+.splat-box img {
+	border: none;
+	max-width: 150px;
+}
 .maybe {
 	color: #fea00e;
+}
+.yes {
+	color: #43ec14;
 }
 
 .yt-video {
 	width: 100%;
 	aspect-ratio: 16/9;
 }
-
 
 .chart-list {
 	padding: 16px 0;
