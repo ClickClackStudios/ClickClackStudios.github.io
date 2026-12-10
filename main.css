@@ -140,6 +140,7 @@ a:hover {
 	text-align: right;
 }
 
+
 .qr-code {
 	border: none;
 	width: 70%;
@@ -246,6 +247,78 @@ input {
 	border: none;
 	margin-bottom: 0 !important;
 }
+
+.profile-links {
+	display: flex;
+	justify-content: space-around;
+}
+.profile-links img {
+	border-radius: 50%;
+	width: 20vw;
+	max-width: 100px;
+}
+.profile {
+	border: 1px solid white;
+	border-radius: 6px;
+	margin: 2rem calc(min(2rem, max(0px, (100vw - 450px) / 6.25)));
+	padding: 1rem;
+	background-color: #0f0f0fe3;
+}
+.p-name {
+	display: flex;
+	align-items: center;
+}
+.p-name img {
+	border-radius: 50%;
+	width: calc(min(6rem, 15vw));
+}
+.p-name h4 {
+	font-size: calc(min(48px, 9.0vw - 1.0rem));
+	margin: 0 1em;
+}
+.profile h5 {
+	font-size: 1em;
+	color: #888;
+}
+.p-style, .p-entry, .p-chart {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	align-items: center;
+}
+.p-style h5, .p-style p,
+.p-entry h5, .p-entry p,
+.p-chart h5, .p-chart p {
+	margin: 1rem 0 0 0;
+}
+
+.p-comment {
+	margin-top: 1.5rem;
+}
+.p-comment, .p-next {
+	font-family: "gg sans","Noto Sans","Helvetica Neue",Helvetica,Arial,sans-serif;
+	text-align: justify;
+}
+.p-next h5 {
+	font-family: "Londrina solid", sans-serif;
+	margin-top: 1.5rem;
+	margin-bottom: 0.5rem;
+}
+.p-next p {
+	margin-top: 0.5rem;
+}
+.p-next p:last-child {
+	margin-bottom: 0;
+}
+
+.emote {
+	display: inline;
+	height: 1em;
+	width: auto;
+	border: none;
+	position: relative;
+	top: 2px;
+}
+
 
 
 #stars {
