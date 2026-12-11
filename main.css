@@ -96,6 +96,7 @@ a:hover {
 .yt-video {
 	width: 100%;
 	aspect-ratio: 16/9;
+	background-color: #333;
 }
 
 .chart-list {
@@ -317,6 +318,28 @@ input {
 	border: none;
 	position: relative;
 	top: 2px;
+}
+.d-none {
+	display: none;
+}
+#image-macro {
+	width: 100%;
+	apsect-ratio: 1;
+	border: 1px solid #666;
+	border-radius: 4px;
+}
+.sappy {
+	opacity: 0;
+	transition: opacity 0.5s;
+	text-align: left;
+}
+.sappy:hover {
+	opacity: 1;
+}
+@media only screen and (max-width: 700px) {
+	.sappy {
+		opacity: 1;
+	}
 }
 
 
